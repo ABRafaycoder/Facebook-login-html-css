@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 90px;
+}
+
+.left h1 {
+    color: #1877f2;
+    font-size: 60px;
+    margin: 0;
+}
+
+.left p {
+    font-size: 22px;
+    width: 400px;
+    color: #1c1e21;
+}
+
+.card {
+    background: white;
+    width: 350px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card input {
+    width: 90%;
+    padding: 14px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.login-btn {
+    background: #1877f2;
+    color: white;
+    border: none;
+    width: 95%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #166ee1;
+}
+
+.forgot {
+    display: block;
+    margin: 12px 0;
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+.create-btn {
+    background: #42b72a;
+    color: white;
+    border: none;
+    width: 70%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.create-btn:hover {
+    background: #36a420;
+}
+
+.bottom-text {
+    text-align: center;
+    font-size: 14px;
+    width: 350px;
+    margin-top: 15px;
+}
+
+.bottom-text a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
